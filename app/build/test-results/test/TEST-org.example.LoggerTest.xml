@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.LoggerTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-10-15T03:01:57" hostname="Alexs-MacBook-Pro.local" time="0.036">
+  <properties/>
+  <testcase name="testLoggerConsoleSimpleImplementsInterface()" classname="org.example.LoggerTest" time="0.02"/>
+  <testcase name="testLoggerConsoleSimpleOverridesMethods()" classname="org.example.LoggerTest" time="0.006"/>
+  <testcase name="testHasLoggerWriteDataMethod()" classname="org.example.LoggerTest" time="0.002"/>
+  <testcase name="testInterfaceExists()" classname="org.example.LoggerTest" time="0.002"/>
+  <testcase name="testHasLoggerStartupMethod()" classname="org.example.LoggerTest" time="0.001"/>
+  <system-out><![CDATA[Current working directory: /Users/alexcarnes/Documents/GitHub/tic-tac-toe-java-template/app
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
